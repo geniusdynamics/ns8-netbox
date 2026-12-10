@@ -18,12 +18,11 @@ reponame="netbox"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=docker.io/netboxcommunity/netbox
-NETBOX_VERSION=v4.7.5-5.1.2
+NETBOX_VERSION=v4.7.7-5.1.2
 # renovate: datasource=docker packageName=docker.io/library/postgres
 POSTGRES_VERSION=18.7-alpine3.24
 # renovate: datasource=docker packageName=docker.io/library/redis
-REDIS_VERSION=8.10.3-alpine3.23
-
+REDIS_VERSION=8.12.2-alpine3.23
 # Create a new empty container image
 container=$(buildah from scratch)
 
